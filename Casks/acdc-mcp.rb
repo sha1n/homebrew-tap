@@ -6,25 +6,25 @@ cask "acdc-mcp" do
     end
   end
 
-  version "0.10.0"
+  version "0.11.0"
 
   on_macos do
     on_arm do
-      sha256 "a1773f7032909a3c44b8499380dcf61b671425ce67fb101febd05cb7dc01bb48"
+      sha256 "1de7bf65913925bda7ceb32eff8e7954ebd802c68cf8c211dde490e7ef8186a2"
       url "https://github.com/sha1n/mcp-acdc-server/releases/download/v#{version}/mcp-acdc-server_Darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "51c59bbf609d25533347100e34c3dc02446a80ffbb5f664dcd5e4fbb4312018d"
+      sha256 "20f79a7c920352b3886d13b4b0617c2a89c315085dad09d2d50040a45989a5f2"
       url "https://github.com/sha1n/mcp-acdc-server/releases/download/v#{version}/mcp-acdc-server_Darwin_x86_64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "d92f3ed2a8e4ce0ca8c8a12c72e11de229929756ea53161132501c1cf8cb5a72"
+      sha256 "3d5d4e0fb46d7313fd85f0c1549ebed35be42dd0bf996450b5d99fdfd4804cd5"
       url "https://github.com/sha1n/mcp-acdc-server/releases/download/v#{version}/mcp-acdc-server_Linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "8897eaaa492953068ca0aa53ede968b92c4aa1f17a3098219dc406f85faf711f"
+      sha256 "0036bcadcfd5511f9055ada09f732d88a447f706362feea28a3750d7c2980b52"
       url "https://github.com/sha1n/mcp-acdc-server/releases/download/v#{version}/mcp-acdc-server_Linux_x86_64.tar.gz"
     end
   end
